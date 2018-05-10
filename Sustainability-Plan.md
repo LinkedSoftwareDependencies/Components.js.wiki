@@ -9,4 +9,5 @@ All new features and fixes are tracked using [issues](https://github.com/LinkedS
 
 ## Long-term
 
-Ghent University has been around for more than 200 years, and imec for more than 30 years. These organizations are dedicated to providing high-quality research output, and ensuring their sustainability. Next to that, Components.js is licensed under the liberal [MIT license](https://github.com/LinkedSoftwareDependencies/Components.js/blob/master/LICENSE.txt). This means that anyone who is willing to, is allowed to maintain its own fork of the software, which voids any legal barriers towards long-term maintenance.
+IDLab (a team of more than 400 researchers) guarantees maintenance of this project for 5 years after initiation.
+IDLab is dedicated to providing high-quality research output, and ensuring their sustainability. Next to that, Components.js is licensed under the liberal [MIT license](https://github.com/LinkedSoftwareDependencies/Components.js/blob/master/LICENSE.txt). This means that anyone who is willing to, is allowed to maintain its own fork of the software, which voids any legal barriers towards long-term maintenance.
